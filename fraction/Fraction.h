@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include <iostream>
 using namespace std;
 class Fraction
@@ -15,10 +15,14 @@ public:
     int getDenominator();
     void input();
     void print();
+    Fraction operator+(const Fraction& obj);
+    Fraction operator-(const Fraction& obj);
+    Fraction operator*(const Fraction& obj);
+    Fraction operator/(const Fraction& obj);
 };
 void printFraction(Fraction f);
-Fraction add(Fraction a, Fraction b);
-Fraction subtract(Fraction a, Fraction b);
-Fraction multiply(Fraction a, Fraction b);
-Fraction divide(Fraction a, Fraction b);
+//Fraction add(Fraction a, Fraction b);
+//Fraction subtract(Fraction a, Fraction b);
+//Fraction multiply(Fraction a, Fraction b);
+//Fraction divide(Fraction a, Fraction b);
 

@@ -1,4 +1,4 @@
-#include <iostream> 
+﻿#include <iostream> 
 using namespace std;
 #include <string>
 #include "Fraction.h"
@@ -15,7 +15,14 @@ int main() {
 	cout << endl;
 	printFraction(b);
 	cout << endl;
-	cout << "Sum: ";
+	cout << "Sum\n";
+	Fraction c = a + b;
+	printFraction(c);
+	cout << endl;
+	Fraction d = a * b;
+	printFraction(d);
+
+	/*cout << "Sum: ";
 	add(a, b).print();
 	cout << endl;
 	cout << "Subtract: ";
@@ -26,5 +33,5 @@ int main() {
 	cout << endl;
 	cout << "Divide: ";
 	divide(a, b).print();
-	cout << endl;
+	cout << endl;*/
 }
